@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="20dp"
+        tools:context=".llistat">
+
+        <TextView
+            android:id="@+id/textNom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nom: "
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingBottom="10dp"/>
+
+        <TextView
+            android:id="@+id/textCurs"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Curs: "
+            android:textSize="16sp"
+            android:paddingBottom="20dp"/>
+
+        <EditText
+            android:id="@+id/inputModul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nom del mòdul"/>
+
+        <EditText
+            android:id="@+id/inputNota"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal"
+            android:hint="Nota"/>
+
+        <Button
+            android:id="@+id/btnAfegir"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Afegir nota"
+            android:layout_marginTop="15dp"/>
+
+        <Button
+            android:id="@+id/btnAnarNotes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Veure notes"
+            android:layout_marginTop="10dp"/>
+
+    </LinearLayout>
+</layout>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navigation"
+    app:startDestination="@id/alumne">
+
+    <fragment
+        android:id="@+id/alumne"
+        android:name="com.luisdam.ptsharedviewmodellivedata.AlumneFragment"
+        android:label="fragment_alumne"
+        tools:layout="@layout/fragment_alumne">
+        <action
+            android:id="@+id/action_alumne_to_llistat"
+            app:destination="@id/llistat" />
+        <action
+            android:id="@+id/action_alumne_to_llistat2"
+            app:destination="@id/llistat" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/llistat"
+        android:name="com.luisdam.ptsharedviewmodellivedata.LlistatFragment"
+        android:label="fragment_llistat"
+        tools:layout="@layout/fragment_llistat">
+
+        <action
+            android:id="@+id/action_llistat_to_notes"
+            app:destination="@id/notes" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/notes"
+        android:name="com.luisdam.ptsharedviewmodellivedata.NotesFragment"
+        android:label="fragment_notes"
+        tools:layout="@layout/fragment_notes" />
+
+</navigation>
